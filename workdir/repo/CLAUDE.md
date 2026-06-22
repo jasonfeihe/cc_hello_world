@@ -1,0 +1,4 @@
+- Prefer the smallest safe change.
+- Do not add dependencies.
+- Run tests after code edits.
+- Keep explanations short and concrete.
